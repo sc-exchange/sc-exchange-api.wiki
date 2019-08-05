@@ -1,6 +1,5 @@
 ### HTTP API Introduction
 * [API Invocation Instruction **must read**](012security_authorization)<br>
-* [Code error description](013error_code)<br>
 
 **Common API**
 * [Acquire Currency Rate](070currency_rate)<br>

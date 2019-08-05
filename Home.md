@@ -1,6 +1,6 @@
 # CoinEx Quantitative Trading API Introduction
 
-Open and simple, CoinEx API makes sure that you can build your own trading tools to achieve a more effective trading strategy. CoinEx API is now available for these features:
+Sc Exchange has such features.
 
 ### HTTP API Introduction
 * [API Invocation Description (**Must Read**)](012security_authorization)<br>
