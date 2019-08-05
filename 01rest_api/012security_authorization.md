@@ -89,6 +89,7 @@ when we have one params, we should do that to get one sign:
 
 make one params json to one String
 
+```
 params {
   'volume': 2, 'price': 2000, 'unique': 'abc', 'type': 'buy', 'symbol': 'BTC_USDT'
 }
@@ -96,9 +97,11 @@ params {
 =========>
 
 make it: volume=2&price=2000&unique=abc&type=buy&symbol=BTC_USDT
+```
+
 
 then use hamcd-sha256 algorithm to make sign:
-'''
+```
 apikey = "your apikey"
 secretkey = "your secret key"
 passphrase = "your passphrase"
@@ -118,5 +121,5 @@ headers={
   "SC_ACCESS_PASSPHRASE":  passphrase
   "SC_ACCESS_FROM":  "API"
 }
-'''
+```
 
