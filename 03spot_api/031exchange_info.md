@@ -7,19 +7,20 @@
 * Request parameter: 
 
   | name | type | required | description |
-  | :--- | :--- | :--- | :--- |
-  | coin_type | String | No | Coin type, e.g. BCH. If no coin_type is entered, the asset config of all the supported coins/tokens will be returned. If coin_type is provided, the asset config of the specific coin/token will be sent back instead.|
 
   
 * Return value description: 
 
   | name | type | description |
   | :--- | :--- | :--- |
-  | can_deposit | bool | coin type deposit status|
-  | can_withdraw | bool | coin type withdraw status |
-  | deposit_least_amount | String | deposit least amount |
-  | withdraw_least_amount | String | withdraw least amount |
-  | withdraw_tx_fee | String | withdraw tx fee |
+  | base_symbol | string | coin name|
+  | target_symbol | string | coin name|
+  | max_price | string | the max price can put|
+  | max_volume | string | the max volume can put|
+  | min_price | string | the min price can put|
+  | min_volume | string | the min volume can put|
+  | price_tick | string | the price user put should be the multi of this value|
+  | volume_tick | string | the volume user put should be the multi of this value|
 
 
 * Example: 
