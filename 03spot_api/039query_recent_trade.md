@@ -18,17 +18,17 @@
   | order_id | int | the order_id of this buy/sell message |
   | avg_price | double | the avg_price of the trade message |
   | data | array | the array of the list item below |
-      | avg_price | double | the avg trade price of the trade |
-      | bs | char | the b/s type of the trade|
-      | fee_target_symbol | string | the coin symbol that costs fees|
-      | open_type | string | the open_type( b/s ) of the order |
-      | order_id | int | the id of the order |
-      | order_status | char |   NOT_TRADED = 'n' , PART_TRADED = 'p' , ALL_TRADED = 'a' , ALL_CANCELED = 'c' ,  PART_CANCELED = 'u';|
-      | price | double | the price of the order |
-      | symbol | string | the trade string of the order |
-      | total_volume | double | the total trade volume of the order |
-      | traded_volume | double | the trade volume of the order |
-      | update_time | int | the timestamp of the order of the recent update time|
+  | avg_price | double | the avg trade price of the trade |
+  | bs | char | the b/s type of the trade|
+  | fee_target_symbol | string | the coin symbol that costs fees|
+  | open_type | string | the open_type( b/s ) of the order |
+  | order_id | int | the id of the order |
+  | order_status | char |   NOT_TRADED = 'n' , PART_TRADED = 'p' , ALL_TRADED = 'a' , ALL_CANCELED = 'c' ,  PART_CANCELED = 'u';|
+  | price | double | the price of the order |
+  | symbol | string | the trade string of the order |
+  | total_volume | double | the total trade volume of the order |
+  | traded_volume | double | the trade volume of the order |
+  | update_time | int | the timestamp of the order of the recent update time|
 
 * Example: 
 
