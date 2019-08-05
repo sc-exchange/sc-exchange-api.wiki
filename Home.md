@@ -3,12 +3,11 @@
 Sc Exchange has such features.
 
 ### HTTP API Introduction
-* [API Invocation Description (**Must Read**)](012security_authorization)<br>
-* [Code Error Description](013error_code)<br>
+* [API Invocation Instruction **must read**](012security_authorization)<br>
 
 **Common API**
-* [Acquire Currency Rate](070currency_rate)<br>
-* [Acquire Asset Config](071asset_config)<br>
+* [Acquire ServerTime](070server_time)<br>
+* [Acquire ExchangeInfo](071exchange_info)<br>
 
 **Market API**
 * [Acquire Market List](020market)<br>
