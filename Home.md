@@ -1,4 +1,4 @@
-# CoinEx Quantitative Trading API Introduction
+# Sc Exhange Quantitative Trading API Introduction
 
 Sc Exchange has such features.
 
@@ -10,11 +10,15 @@ Sc Exchange has such features.
 
 **Spot API**
 * [Acquire Market Info](031exchange_info)<br>
-* [Acquire Market Statistics](021ticker)<br>
-* [Acquire Market Depth](022depth)<br>
-* [Acquire Latest Transaction Data](023deals)<br>
-* [Acquire K-Line Data](024kline)<br>
-* [Acquire Market Information](025marketinfo)<br>
+* [Acquire Market Depth](032market_depth)<br>
+* [Acquire Market Trades](0321market_trades)<br>
+* [Acquire User Balance](033get_account_info)<br>
+* [Acquire Trade Limit](034trade_limit)<br>
+* [Acquire Cancel User Order](035cancel_order)<br>
+* [Acquire Query User Order](036query_order)<br>
+* [Acquire Query User Open Order](037query_open_order)<br>
+* [Acquire Query User Recent Complete Orders](038query_recent_complete_orders)<br>
+* [Acquire Query User Recent Trade](039query_recent_trade)<br>
 
 
 ### WebSocket API Introduction
