@@ -11,7 +11,7 @@
 
   | name | type | description |
   | :--- | :--- | :--- |
-  | rate | String | currency rate |
+  | epoch | double | currency time , millseconds |
 
 
 * Example: 

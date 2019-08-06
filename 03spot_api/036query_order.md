@@ -2,7 +2,7 @@
 
 * Request description: acquire asset config
 * Request type: POST 
-* Signature required: No
+* Signature required: Yes
 * Request Url:[http://119.3.65.40:3333/api/spot/v1/query_order](https://api.coinex.com/v1/common/asset/config)  
 * Request parameter: 
 
