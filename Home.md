@@ -22,23 +22,14 @@ Sc Exchange has such features.
 
 
 ### WebSocket API Introduction
-* [API Invocation Description (**Must Read**)](041request_description)<br>
-* [Code Error Description](042error_code)<br>
+* [API Invocation Description (**Must Read**)](041websocket_description)<br>
 
 **System API**
-* [Ping](048ping)<br>
-* [System Time](049time)<br>
+* [Ping](044ping)<br>
 
 **Market API**
-* [Market Status API](053state)<br>
-* [Market Depth API](044depth)<br>
-* [Latest Transaction API](045deals)<br>
-* [K-Line Data API](046kline)<br>
-
-**Trading API**
-* [ID Verification API](050id_verification)<br>
-* [Asset API](051asset)<br>
-* [Order API](052order)<br>
+* [Market Depth API subscribe inc_tick](042subscribe_inc_tick)<br>
+* [Market Depth API subscribe tick](043subscribe_tick)<br>
 
 ***
 
