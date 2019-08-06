@@ -33,5 +33,5 @@ Sc Exchange has such features.
 
 ***
 
-If any problems occur when using API, please contact us: support@coinex.com
+If any problems occur when using API, please contact us: support@sc_exchange.com
 

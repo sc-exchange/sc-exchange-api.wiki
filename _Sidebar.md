@@ -1,9 +1,6 @@
 ### HTTP API Introduction
 * [API Invocation Instruction **must read**](012security_authorization)<br>
 
-### HTTP API Introduction
-* [API Invocation Instruction **must read**](012security_authorization)<br>
-
 **Common API**
 * [Acquire ServerTime](020server_time)<br>
 
@@ -21,25 +18,13 @@
 
 
 ### WebSocket API Introduction
-* [API Invocation Instruction **must read**](041request_description)<br>
-* [Code error description](042error_code)<br>
+* [API Invocation Description (**Must Read**)](041websocket_description)<br>
 
+**System API**
+* [Ping](044ping)<br>
 
-  **System API**
-* [Ping](048ping)<br>
-* [System Time](049time)<br>
+**Market API**
+* [Market Depth API subscribe inc_tick](042subscribe_inc_tick)<br>
+* [Market Depth API subscribe tick](043subscribe_tick)<br>
 
-
-  **Market API**
-* [Market Status API](053state)<br>
-* [Market Depth API](044depth)<br>
-* [Latest Transaction API](045deals)<br>
-* [K-Line Data API](046kline)<br>
-
-
-  **Trading API**
-* [ID Verification API](050id_verification)<br>
-* [Asset API](051asset)<br>
-* [Order API](052order)<br>
-
-
+***
